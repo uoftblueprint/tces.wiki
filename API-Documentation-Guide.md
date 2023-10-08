@@ -1,15 +1,75 @@
-Helpful pages:
+The [Mozilla Web Docs](https://developer.mozilla.org/en-US/docs/Web/HTTP) are a very helpful addition resource
 
-JS types: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures (JS is not strongly typed but let's be certain of what values are expected and retrieved)
+---
 
-# Web Page
+# API Documentation Example
+## API Name: [Your API Name]
+### [Method Name]
+- **Route**: [API Route]
+- **HTTP Method**: [HTTP Method (GET, POST, PUT, DELETE, etc.)]
 
-## [`</API Method Name/>`](https://github.com/uoftblueprint/tces/wiki/API-Documentation-Guide#api-method-name)
+Description
 
-- Add a description about what the method does
-- What does it store/modify? What file stucture are you storing the value with in RNFS?
-- What does it retrieve? What file are you looking up in RNFS? Is it ok if it's not there?
-- What does it delete? What file are you deleting in RNFS?
+[Description of what this API endpoint does]
 
-### Returns
-What does it return? In most cases a promise, but if you are retrieving a value, specify the type, or domain of values if applicable
+Request
+
+[Specify request parameters, if any]
+
+- [Parameter 1]: [Description and type]
+- [Parameter 2]: [Description and type]
+- ...
+
+Response
+
+[Specify the response format]
+
+- **Success Response**:
+
+  - **Status Code**: [HTTP status code]
+  - **Data Returned**: [Description of the data returned on success]
+  - **Example Response**:
+  ```json
+  {
+    "status": "success",
+    "message": "Resource retrieved successfully",
+    "data": {
+      "id": 123,
+      "name": "John Doe",
+      "email": "johndoe@example.com",
+      "role": "user"
+    }
+  }
+  ```
+- **Error Response**:
+  - **Status Code**: [HTTP status code]
+  - **Data Returned**: [Description of the error response]
+  - **Example Response**:
+  ```json
+  {
+    "status": "error",
+    "message": "Invalid input data",
+    "errors": [
+      {
+        "field": "email",
+        "message": "Email address is required"
+      },
+      {
+        "field": "password",
+        "message": "Password must be at least 8 characters long"
+      }
+    ]
+  }
+  ```
+
+Data Storage/Modification
+
+[Explain what data is stored or modified by this API]
+
+Data Retrieval
+
+[Explain what data can be retrieved using this API]
+
+Data Deletion
+
+[Explain what data can be deleted using this API]
