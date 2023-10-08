@@ -1,7 +1,7 @@
-## Welcome to the TCES Wiki.
+Welcome to the TCES Wiki.
 
-### App Architecture
+**App Architecture**
 
-### API Documentation
+**API Documentation**
 
-### Development Aids
+**Development Aids**
