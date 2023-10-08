@@ -1,5 +1,7 @@
 The [Mozilla Web Docs](https://developer.mozilla.org/en-US/docs/Web/HTTP) are a very helpful addition resource
 
+You can remove all unused fields from documentation
+
 ---
 
 # API Documentation Example
