@@ -16,7 +16,7 @@ git checkout -b <branch-name>
 1. **Commit Messages**:
 - Use a standard format for commit messages, including the Linear issue identifier (e.g., TCES-1) and a concise description.
 ```shell
-git commit -m "[TCES-1] Added new files to the repository"
+git commit -m "TCES-1 Added new files to the repository"
 ```
 
 ## Branch Management
