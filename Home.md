@@ -1,8 +1,10 @@
 Welcome to the TCES Wiki.
 
 **App Architecture**
+- [Application Architecture Diagram](https://github.com/uoftblueprint/tces/wiki/Application-Architecture-Diagram)
 
 **Database Schema**
+- [Database Schema](https://github.com/uoftblueprint/tces/wiki/Database-Schema)
 
 **API Documentation**
 - [API Documentation Guide](https://github.com/uoftblueprint/tces/wiki/API-Documentation-Guide)
