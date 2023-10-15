@@ -13,6 +13,8 @@ Express.js - Backend: https://expressjs.com/
 
 For future reference
 
+MUI (Frontend-Component Library): https://mui.com/material-ui/getting-started/
+
 Vitest: https://vitest.dev/
 
 Pino: https://github.com/pinojs/pino
