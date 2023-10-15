@@ -11,3 +11,4 @@ Welcome to the TCES Wiki.
 
 **Development Aids**
 - [Git Workflow with Linear Integration](https://github.com/uoftblueprint/tces/wiki/Git-Workflow-with-Linear-Integration)
+- [Guides and Documentation](https://github.com/uoftblueprint/tces/wiki/Guides-and-Documentation)
