@@ -1,5 +1,5 @@
 Javascript (up to you to decide how much of each of these you should watch): 
-* Quick Guide: https://www.youtube.com/watch?v=W6NZfCO5SIk
+* Quick Guide: https://youtu.be/W6NZfCO5SIk?si=g0QCWKVR0FMdzGCR
 * In-Depth Guide: https://www.youtube.com/watch?v=PkZNo7MFNFg
 
 React.js - Frontend (Please follow along with the entire guide): https://react.dev/learn/tutorial-tic-tac-toe
