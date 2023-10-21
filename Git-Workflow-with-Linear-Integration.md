@@ -7,7 +7,9 @@ This document outlines a Git workflow that integrates with Linear, a ticket trac
 ## Branching
 
 1. **Branch Naming**:
-- Obtain the branch name from the Linear issue by copying it.
+- Obtain the branch name from the Linear issue by copying it. 
+<img width="1369" alt="image" src="https://github.com/uoftblueprint/tces/assets/58835213/8484a090-8824-4afc-ac4c-ab7ffdedbe75">
+
 - Create a new Git branch using the copied name.
 ```shell
 git checkout -b <branch-name>
