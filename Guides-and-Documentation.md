@@ -15,6 +15,8 @@ For future reference
 
 MUI (Frontend-Component Library): https://mui.com/material-ui/getting-started/
 
+ORM Object-Relational Mapping: Sequelize https://sequelize.org/docs/v6/getting-started/
+
 Vitest: https://vitest.dev/
 
 Pino: https://github.com/pinojs/pino
