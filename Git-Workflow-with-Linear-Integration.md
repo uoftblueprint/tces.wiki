@@ -33,9 +33,17 @@ git merge main
 ```
 
 ## Pull Requests
-1. **Pull Request Naming**:
+1. Run the linter in the necessary directory or directories to check for any errors
+```shell
+npm run lint
+```
+2. Run the formatter in the event of any failed lints for the necessary directory or directories
+```shell
+npm run format
+```
+3. **Pull Request Naming**:
 - Name your PRs to match your branch names. This makes it easier to link PRs with Linear issues.
-2. **PR Description**:
+4. **PR Description**:
 - Use "magic words" in the PR description to link it with Linear issues. Examples:
   - `Fixes TCES-1`: This automatically closes the issue when the PR is merged.
   - Here is a list of all magic words: `close`, `closes`, `closed`, `closing`, `fix`, `fixes`, `fixed`, `fixing`, `resolve`, `resolves`, `resolved`, `resolving`, `complete`, `completes`, `completed`, `completing`
