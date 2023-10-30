@@ -17,6 +17,7 @@ git checkout -b <branch-name>
 ## Commits
 1. **Commit Messages**:
 - Use a standard format for commit messages, including the Linear issue identifier (e.g., TCES-1) and a concise description.
+- Using magic words from the **Pull Request** section will link the commit to a Linear issue
 ```shell
 git commit -m "Completing TCES-1 Added new files to the repository"
 ```
@@ -33,6 +34,7 @@ git merge main
 ```
 
 ## Pull Requests
+See the [README](https://github.com/uoftblueprint/tces#useful-docker-commands) on how to access the Docker terminals
 1. Run the linter in the necessary directory or directories to check for any errors
 ```shell
 npm run lint
