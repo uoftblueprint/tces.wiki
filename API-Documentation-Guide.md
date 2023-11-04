@@ -77,7 +77,7 @@ Data Deletion
 [Explain what data can be deleted using this API]
 
 
-
+# Authorization API
 ## Login, Logout, Creating Users
 ### Login
 - **Route**: <backend_url>/login
