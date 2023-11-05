@@ -1,60 +1,79 @@
 # Diagram
-![Database Schema](https://github.com/uoftblueprint/tces/assets/41130718/4adb07bd-1ac3-4e6c-b926-c324e819b02f)
+![Database Schema](https://github.com/uoftblueprint/tces/assets/41130718/0ac0b79c-f1a7-4ffd-888b-f791640cee1a)
 
 # Tables
 
-## Users
+## User
 **Fields**
-- id
-- first_name
-- last_name
-- email
-- password
+- id integer [primary key]
+- first_name string [not null]
+- last_name string [not null]
+- email string [not null, unique]
+- password string [not null]
+- salt string [not null]
 
-## Clients
+## Client
 **Fields**
-- id
-- owner
-- creator
-- first_name
-- last_name
-- email
-- phone_number
-- status
-- closure_data
-- time_since_closure
-- status_at_exit
-- status_at_3_months
-- status_at_6_months
-- status_at_12_months
+- id integer [primary key]
+- owner user [not null]
+- creator user [not null]
+- name string
+- email string
+- phone_number string
+- status string
+- closure_date timestamp
+- status_at_exit enum('active', 'closed_to_employed', 'closed_to_training', 'closed_to_no_results')
+- status_at_3_months enum('active', 'closed_to_employed', 'closed_to_training', 'closed_to_no_results')
+- status_at_6_months enum('active', 'closed_to_employed', 'closed_to_training', 'closed_to_no_results')
+- status_at_12_months enum('active', 'closed_to_employed', 'closed_to_training', 'closed_to_no_results')
 
-## Job Leads
+## Job Lead
 **Fields**
-- id
-- owner
-- creator
-- title
-- employer
-- compensation
-- job_type
-- hours_per_week
-- noc_code
-- expiration_date
-- job_description
+- id integer [primary key]
+- owner user [not null]
+- creator user [not null]
+- title string [not null]
+- employer string [not null]
+- compensation_min integer
+- compensation_max integer
+- employment_type enum('Full Time', 'Part Time', 'Casual', 'On-Call') [not null]
+- hours_per_week integer
+- noc integer
+- expiration_date timestamp
+- num_of_positions integer
+- job_description string
 
-## Employers
+## Employer
 **Fields**
-- id
-- owner
-- creator
-- name
-- phone_number
-- fax
-- email
-- website
-- naics_code
-- address
-- contacts
+- id integer [primary key]
+- owner user [not null]
+- creator user [not null]
+- name string
+- legal_name string
+- phone_number string
+- fax string
+- email string
+- website string
+- naics_code integer
+- address string
+- city string
+- province string
+- postal_code string
+- secondary_address string
+- secondary_city string
+- secondary_province string
+- secondary_postal_code string
+- contacts array[employer_contact]
+- job_leads array[job_lead]
+
+## Employer Contact
+**Fields**
+- id integer [primary key]
+- name string [not null]
+- email string [not null]
+- job_type string [not null]
+- phone_number string [not null]
+- alt_phone_number string
 
 ## Timelines
 TBD
