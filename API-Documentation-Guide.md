@@ -24,45 +24,8 @@ Request
 
 Response
 
-[Specify the response format]
+**See https://github.com/omniti-labs/jsend for specifications on how to format json responses.**
 
-- **Success Response**:
-
-  - **Status Code**: [HTTP status code]
-  - **Data Returned**: [Description of the data returned on success]
-  - **Example Response**:
-  ```json
-  {
-    "status": "success",
-    "message": "Resource retrieved successfully",
-    "data": {
-      "id": 123,
-      "name": "John Doe",
-      "email": "johndoe@example.com",
-      "role": "user"
-    }
-  }
-  ```
-- **Error Response**:
-  - **Status Code**: [HTTP status code]
-  - **Data Returned**: [Description of the error response]
-  - **Example Response**:
-  ```json
-  {
-    "status": "error",
-    "message": "Invalid input data",
-    "errors": [
-      {
-        "field": "email",
-        "message": "Email address is required"
-      },
-      {
-        "field": "password",
-        "message": "Password must be at least 8 characters long"
-      }
-    ]
-  }
-  ```
 
 Data Storage/Modification
 
