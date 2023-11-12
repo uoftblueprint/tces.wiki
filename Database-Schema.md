@@ -9,8 +9,8 @@
 - first_name string [not null]
 - last_name string [not null]
 - email string [not null, unique]
-- password string [not null]
-- salt string [not null]
+- password binary [not null]
+- salt binary [not null]
 
 ## Client
 **Fields**
