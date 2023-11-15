@@ -33,7 +33,7 @@
 - owner user [not null]
 - creator user [not null]
 - title string [not null]
-- employer string [not null]
+- employer Employer [not null]
 - compensation_min integer
 - compensation_max integer
 - employment_type enum('Full Time', 'Part Time', 'Casual', 'On-Call') [not null]
