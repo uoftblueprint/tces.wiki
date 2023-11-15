@@ -75,13 +75,13 @@
 
 ## Employer to Employer Contact
 ### One-to-Many conjunction table
-**Fields
+**Fields**
 - employer Employer [not null]
 - employer_contact EmployerContact [not null]
 
 ## Employer to Job Leads
 ### One-to-many conjunction table
-**Fields
+**Fields**
 - employer Employer [not null]
 - job_lead JobLead [not null]
 
