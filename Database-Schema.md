@@ -63,8 +63,6 @@
 - secondary_city string
 - secondary_province string
 - secondary_postal_code string
-- contacts array[employer_contact]
-- job_leads array[job_lead]
 
 ## Employer Contact
 **Fields**
@@ -74,6 +72,18 @@
 - job_type string [not null]
 - phone_number string [not null]
 - alt_phone_number string
+
+## Employer to Employer Contact
+### One-to-Many conjunction table
+**Fields
+- employer Employer [not null]
+- employer_contact EmployerContact [not null]
+
+## Employer to Job Leads
+### One-to-many conjunction table
+**Fields
+- employer Employer [not null]
+- job_lead JobLead [not null]
 
 ## Timelines
 TBD
