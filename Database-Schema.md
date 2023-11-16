@@ -1,5 +1,5 @@
 # Diagram
-![Database Schema](https://github.com/uoftblueprint/tces/assets/41130718/0ac0b79c-f1a7-4ffd-888b-f791640cee1a)
+![Database Schema](https://github.com/uoftblueprint/tces/assets/41130718/693c92e2-0b4e-4d2a-af86-9e14aedc7510)
 
 # Tables
 
