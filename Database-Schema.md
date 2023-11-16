@@ -11,6 +11,7 @@
 - email string [not null, unique]
 - password binary [not null]
 - salt binary [not null]
+- is_admin boolean [not null]
 
 ## Client
 **Fields**
@@ -20,12 +21,12 @@
 - name string
 - email string
 - phone_number string
-- status string
+- status enum('active', 'closed')
 - closure_date timestamp
-- status_at_exit enum('active', 'closed_to_employed', 'closed_to_training', 'closed_to_no_results')
-- status_at_3_months enum('active', 'closed_to_employed', 'closed_to_training', 'closed_to_no_results')
-- status_at_6_months enum('active', 'closed_to_employed', 'closed_to_training', 'closed_to_no_results')
-- status_at_12_months enum('active', 'closed_to_employed', 'closed_to_training', 'closed_to_no_results')
+- status_at_exit enum('employed', 'training', 'no_results')
+- status_at_3_months enum('employed', 'training', 'no_results')
+- status_at_6_months enum('employed', 'training', 'no_results')
+- status_at_12_months enum('employed', 'training', 'no_results')
 
 ## Job Lead
 **Fields**
