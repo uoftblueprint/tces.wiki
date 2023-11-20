@@ -1,5 +1,6 @@
 # Diagram
-![Database Schema](https://github.com/uoftblueprint/tces/assets/41130718/693c92e2-0b4e-4d2a-af86-9e14aedc7510)
+![Dbdiagram Untitled (1)](https://github.com/uoftblueprint/tces/assets/41130718/ecd67dc4-04ef-436a-960d-c009ee7c3b53)
+
 
 # Tables
 
@@ -18,14 +19,15 @@
 - id integer [primary key]
 - owner user [not null]
 - creator user [not null]
-- name string
+- name string [not null]
 - email string
 - phone_number string
-- status enum('active', 'closed')
+- status enum('active', 'r_and_i', 'closed')
 - closure_date timestamp
 - status_at_exit enum('employed', 'training', 'no_results')
 - status_at_3_months enum('employed', 'training', 'no_results')
 - status_at_6_months enum('employed', 'training', 'no_results')
+- status_at_9_months enum('employed', 'training', 'no_results')
 - status_at_12_months enum('employed', 'training', 'no_results')
 
 ## Job Lead
@@ -40,6 +42,7 @@
 - employment_type enum('Full Time', 'Part Time', 'Casual', 'On-Call') [not null]
 - hours_per_week integer
 - noc integer
+- creation_date timestamp
 - expiration_date timestamp
 - num_of_positions integer
 - job_description string
@@ -49,7 +52,7 @@
 - id integer [primary key]
 - owner user [not null]
 - creator user [not null]
-- name string
+- name string [not null]
 - legal_name string
 - phone_number string
 - fax string
@@ -70,7 +73,7 @@
 - id integer [primary key]
 - name string [not null]
 - email string [not null]
-- job_type string [not null]
+- job_title string
 - phone_number string [not null]
 - alt_phone_number string
 
