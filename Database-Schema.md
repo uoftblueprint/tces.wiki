@@ -1,5 +1,5 @@
 # Diagram
-![DbDiagram Untitled (2)](https://github.com/uoftblueprint/tces/assets/41130718/1a1815ea-7b6a-4ca9-a561-147355161f7c)
+![Untitled (2)](https://github.com/uoftblueprint/tces/assets/41130718/b99c61ee-faf9-45e0-ad3a-a41e5c73cfbf)
 
 # Tables
 
@@ -38,13 +38,13 @@
 - employer Employer [not null]
 - compensation_min integer
 - compensation_max integer
-- employment_type enum('Full Time', 'Part Time', 'Casual', 'On-Call') [not null]
+- employment_type enum('Full Time', 'Part Time', 'Casual', 'On-Call')
 - hours_per_week integer
 - noc integer
-- creation_date timestamp
+- creation_date timestamp [not null]
 - expiration_date timestamp
-- num_of_positions integer
-- job_description string
+- num_of_positions integer [not null]
+- job_description string [not null]
 
 ## Employer
 **Fields**
