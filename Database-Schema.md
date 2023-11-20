@@ -1,5 +1,5 @@
 # Diagram
-![Untitled (2)](https://github.com/uoftblueprint/tces/assets/41130718/b99c61ee-faf9-45e0-ad3a-a41e5c73cfbf)
+![Untitled from dbdiagram](https://github.com/uoftblueprint/tces/assets/41130718/3230632f-06fa-448e-8c45-b327d2f8245c)
 
 # Tables
 
@@ -18,6 +18,8 @@
 - id integer [primary key]
 - owner user [not null]
 - creator user [not null]
+- date_added timestamp [not null] -> generated on creation
+- date_updated timestamp [not null] -> generated on creation and all future PUT requests
 - name string [not null]
 - email string
 - phone_number string
@@ -51,6 +53,7 @@
 - id integer [primary key]
 - owner user [not null]
 - creator user [not null]
+- date_added timestamp [not null] -> generated on creation
 - name string [not null]
 - legal_name string
 - phone_number string
