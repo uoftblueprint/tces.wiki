@@ -1,6 +1,5 @@
 # Diagram
-![Dbdiagram Untitled (1)](https://github.com/uoftblueprint/tces/assets/41130718/ecd67dc4-04ef-436a-960d-c009ee7c3b53)
-
+![DbDiagram Untitled (2)](https://github.com/uoftblueprint/tces/assets/41130718/1a1815ea-7b6a-4ca9-a561-147355161f7c)
 
 # Tables
 
