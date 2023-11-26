@@ -145,3 +145,29 @@ N/A
 Data Deletion
 
 N/A
+# Users API
+## Create User, Update User, Get All Users, Get single User, Delete User
+### Update User
+- **Route**: <backend_url>/<user_id>
+- **HTTP Method**: PUT
+
+Description
+
+This API endpoint is used to update an existing user.
+
+Request
+
+- [OPTIONAL] first_name: `string`. The new first name of the user
+- [OPTIONAL] last_name: `string`. The new last name of the user
+- [OPTIONAL] password: `string`. The new password of the user
+- [OPTIONAL] email: `string`. The new email of the user
+Response
+
+Data Storage/Modification
+
+
+Data Retrieval
+
+
+Data Deletion
+
