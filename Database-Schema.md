@@ -1,5 +1,7 @@
 # Diagram
-![Untitled from dbdiagram](https://github.com/uoftblueprint/tces/assets/41130718/3230632f-06fa-448e-8c45-b327d2f8245c)
+<img width="1103" alt="Screenshot 2024-01-08 at 14 11 06" src="https://github.com/uoftblueprint/tces/assets/41130718/e92dc85f-ce9c-4b97-9cae-936f8794f6bd">
+
+
 
 # Tables
 
@@ -94,4 +96,30 @@
 - job_lead JobLead [not null]
 
 ## Timelines
-TBD
+### Client
+- id integer [primary key]
+- date_added timestamp
+- type enum('update', 'contact', 'placement', 'note') [not null]
+- title string [not null]
+- body string [not null]
+- client client
+- job_lead job_lead
+
+### Job Lead
+- id integer [primary key]
+- date_added timestamp
+- type enum('placement', 'note') [not null]
+- title string [not null]
+- body string [not null]
+- client client
+- job_lead job_lead
+
+### Employer
+- id integer [primary key]
+- date_added timestamp [not null] -> generated on creation
+- type enum('contact', 'job', 'placement', 'note') [not null]
+- title string [not null]
+- body string [not null]
+- employer_contact employer_contact
+- client client
+- job_lead job_lead
