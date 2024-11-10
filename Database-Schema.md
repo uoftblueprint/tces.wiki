@@ -123,3 +123,21 @@
 - employer_contact employer_contact
 - client client
 - job_lead job_lead
+
+## Job Posts
+- id integer [primary key]
+- title string [not null] 
+- employer string
+- location string 
+- hours_per_week int
+- rate_of_pay_min decimal(10,0)
+- rate_of_pay_max decimal(10,0)
+- rate_of_pay_frequency enum('Hourly','Weekly','Annually','Commission','Base_Commission')
+- job_type json
+- close_date date_time
+- job_description text
+- custome_questions json
+- creator int [not null]
+- state enum('Draft','Active','Inactive') [not null] (Default-> Draft)
+- createdAt datetime [not null] -> generated on creation 
+- updatedAt datetime [not null] -> generated on creation 
