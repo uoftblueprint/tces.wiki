@@ -125,6 +125,7 @@
 - job_lead job_lead
 
 ## Job Posts
+**Fields**
 - id integer [primary key]
 - title string [not null] 
 - employer string
